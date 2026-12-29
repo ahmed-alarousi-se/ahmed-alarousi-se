@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Ahmed Al-Arousi, Software and AI Systems Engineer" width="100%"/>
+<img src="assets/hero.svg" alt="Ahmed Al-Arousi, Full-Stack and AI Systems Engineer" width="100%"/>
 
 <br/>
 
@@ -15,17 +15,15 @@
 
 ## About
 
-I'm a software engineering student building production-oriented backend systems, full-stack applications, and AI-powered tools. I focus on turning ambiguous requirements into clean architectures, well-structured APIs, and software that stays maintainable as it grows beyond the prototype stage.
+I'm a Software Engineering student at **Final International University** (North Cyprus) building production-oriented full-stack applications, secure backend APIs, and document-grounded AI/RAG systems.
 
-My current interests include REST API design, scalable backend architecture, RAG and document intelligence, AI agents, and workflow automation. My day-to-day stack is Python, FastAPI, PostgreSQL, TypeScript, React, Next.js, and Docker.
-
-I care about clean architecture, SOLID principles, security, and writing code that the next engineer can understand.
+I care about what happens after the prototype works—multi-tenant data isolation, predictable failure modes, clean architecture, and interfaces that stay fast and clear under real workloads. My day-to-day stack centers on **Python, FastAPI, PostgreSQL, TypeScript, React 19, Docker, and ChromaDB**.
 
 ---
 
 ## Engineering Focus
 
-<img src="assets/engineering.svg" alt="Engineering focus: backend systems, AI and LLM systems, full-stack development, system architecture, workflow automation, database and API design" width="100%"/>
+<img src="assets/engineering.svg" alt="Engineering focus: AI and RAG systems, backend and security, full-stack web UI, browser extensions, system architecture, and data and search pipelines" width="100%"/>
 
 ---
 
@@ -33,33 +31,35 @@ I care about clean architecture, SOLID principles, security, and writing code th
 
 | Area | Technologies |
 |---|---|
-| **Backend** | Python, FastAPI, Node.js, REST APIs, JWT |
-| **Frontend** | TypeScript, React, Next.js |
-| **Data** | PostgreSQL, Firebase |
-| **AI** | AI agents, RAG, LLM workflows, document intelligence |
-| **DevOps & Tools** | Docker, Git, GitHub |
+| **Backend & Security** | Python, FastAPI, Celery, Node.js, REST APIs, JWT, RBAC, PostgreSQL RLS, ClamAV, Docker Sandboxing |
+| **Frontend & Extensions** | TypeScript, React 19, Next.js, Vite, Tailwind CSS, Chrome/Edge/Firefox Extensions, Arabic RTL / English LTR |
+| **Data & Vector** | PostgreSQL, ChromaDB, Redis, Firebase Auth, Alembic |
+| **AI, RAG & Voice** | Hybrid Search (Vector + BM25), Ollama Embeddings, Adaptive OCR (Tesseract + RapidOCR PP-OCRv6), faster-whisper, Kokoro TTS |
+| **DevOps & Testing** | Docker Compose, Caddy, Git, GitHub Actions CI, pytest, Vitest |
 
 ---
 
 ## Featured Projects
 
-<img src="assets/projects.svg" alt="Featured projects: JockerNET, an internet service provider platform, and NexTalk, a real-time communication platform in progress" width="100%"/>
+<img src="assets/projects.svg" alt="Featured projects: Aether Link RAG platform and LMS extension, JockerNET ISP platform, and NexTalk real-time communication platform" width="100%"/>
 
-**[JockerNET](https://jokerisp.com/en)** — Production platform for an internet service provider. Includes customer portals, subscription and billing flows, authentication with role-based access control, audit logging, and full Arabic and English interfaces. [Add a line on your role, scale, or key technical decisions.]
+**[Aether Link (`RAG-Model`)](https://github.com/ahmed-alarousi-se/RAG-Model)** — Multi-tenant document intelligence & context-aware RAG platform with a cross-browser Moodle LMS side-panel extension. Features ClamAV scanning, a no-network Docker parser sandbox, adaptive printed & handwritten OCR (PP-OCRv6), hybrid vector + BM25 retrieval with inline `[n]` citations, Live Voice (faster-whisper + Kokoro TTS), PostgreSQL Row-Level Security across 12 tables, and 1,700+ automated tests. My work spanned the RAG retrieval/grounding overhaul, collection & multi-file scoping, the LMS browser extension, voice dictation, and the React/TypeScript workspace & admin UI.
 
-**NexTalk** — Real-time communication platform (in progress). [Add the core features you're building, such as messaging, presence, or WebSocket architecture.]
+**[JockerNET](https://jokerisp.com/en)** — Production web platform for an internet service provider featuring customer portals, subscription and billing flows, role-based access views, and audit dashboards. Contributed as **Frontend / UI Engineer**, designing and building the responsive web application and full bilingual Arabic (RTL) and English (LTR) interface.
+
+**[NexTalk](https://github.com/ahmed-alarousi-se/NexTalk)** — Real-time communication platform (in progress). Full-stack TypeScript, React, FastAPI, PostgreSQL, and Firebase Auth monorepo built around WebSocket-driven messaging and live presence.
 
 ---
 
 ## Currently Building
 
-AI-powered backend systems that combine document intelligence and RAG pipelines with agentic workflows, built on production-grade APIs.
+Refining production RAG architectures—specifically retrieval precision, multi-tenant access boundaries, OCR benchmarking on messy real-world documents, and browser-native AI workflows.
 
 ---
 
 ## Get in Touch
 
-Open to backend, full-stack, and AI engineering roles and collaborations. The fastest way to reach me is email.
+Open to **Backend, Full-Stack, and AI Engineering** roles, internships, and collaborations. The fastest way to reach me is email.
 
 - Portfolio: [al-arousi.com](https://al-arousi.com)
 - LinkedIn: [ahmed-alarousi-0453213aa](https://www.linkedin.com/in/ahmed-alarousi-0453213aa)
