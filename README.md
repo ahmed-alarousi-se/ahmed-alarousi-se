@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Ahmed Al-Arousi, Full-Stack and AI Systems Engineer" width="100%"/>
+<img src="assets/hero.svg?v=2" alt="Ahmed Al-Arousi, Full-Stack and AI Systems Engineer" width="100%"/>
 
 <br/>
 
@@ -23,7 +23,7 @@ I care about what happens after the prototype works—multi-tenant data isolatio
 
 ## Engineering Focus
 
-<img src="assets/engineering.svg" alt="Engineering focus: AI and RAG systems, backend and security, full-stack web UI, browser extensions, system architecture, and data and search pipelines" width="100%"/>
+<img src="assets/engineering.svg?v=2" alt="Engineering focus: AI and RAG systems, backend and security, full-stack web UI, browser extensions, system architecture, and data and search pipelines" width="100%"/>
 
 ---
 
@@ -41,7 +41,7 @@ I care about what happens after the prototype works—multi-tenant data isolatio
 
 ## Featured Projects
 
-<img src="assets/projects.svg" alt="Featured projects: Aether Link RAG platform and LMS extension, JockerNET ISP platform, and NexTalk real-time communication platform" width="100%"/>
+<img src="assets/projects.svg?v=2" alt="Featured projects: Aether Link RAG platform and LMS extension, JockerNET ISP platform, and NexTalk real-time communication platform" width="100%"/>
 
 **[Aether Link (`RAG-Model`)](https://github.com/ahmed-alarousi-se/RAG-Model)** — Multi-tenant document intelligence & context-aware RAG platform with a cross-browser Moodle LMS side-panel extension. Features ClamAV scanning, a no-network Docker parser sandbox, adaptive printed & handwritten OCR (PP-OCRv6), hybrid vector + BM25 retrieval with inline `[n]` citations, Live Voice (faster-whisper + Kokoro TTS), PostgreSQL Row-Level Security across 12 tables, and 1,700+ automated tests. My work spanned the RAG retrieval/grounding overhaul, collection & multi-file scoping, the LMS browser extension, voice dictation, and the React/TypeScript workspace & admin UI.
 
